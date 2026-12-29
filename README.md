@@ -77,12 +77,12 @@ I design fleets of coding agents: what runs where, on which model, who reviews i
 Studying systems design and architecture by building libraries and frameworks\.
 
 - **Rust**: GPU charts, trading core, editor crates
-- **Blood**: 16 libraries on the roadmap
+- **Blood**: 13 libraries on the roadmap
 - **Rattle**: studying: proofs in the type system
 
 - **oxyngine**: GPU interface engine for desktop apps\. Roadmap: stent, ligature, iris, sinew, soma\.
-- **bl3d**: light, cross\-platform 3D\. Roadmap: artery, pigment, osteon, graft\.
-- **weblood**: full\-stack web on WebAssembly\. Roadmap: suture, pulse, membrane, centrifuge\.
+- **bl3d**: light, cross\-platform 3D\. Roadmap: artery, pigment, osteon\.
+- **weblood**: full\-stack web on WebAssembly\. Roadmap: suture, centrifuge\.
 
 ## Experience
 
